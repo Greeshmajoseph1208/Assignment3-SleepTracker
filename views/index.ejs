@@ -1,0 +1,78 @@
+<%- include partials/header.ejs %>
+<%- include partials/main_nav.ejs %>
+
+<!--Main content-->
+<main>
+
+    <!--Splash page-->
+    <section class="content">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <div class="col-md-7">
+                    <h1>Welcome to SleepTracker</h1>
+
+                    <h3>Rest & Record</h3>
+
+                    <p>
+                        Welcome to your personalized sleep journal.
+                        Record your bedtime, wake-up time
+                        and sleep quality - All in one place.
+                    </p>
+
+                    <a href="/sleep" class="btn btn-light">
+                        <i class="fas fa-book-open"></i>
+                        View Sleep Records
+                    </a>
+
+                    <a href="/sleep/add" class="btn btn-outline-light">
+                        <i class="fas fa-plus-circle"></i>
+                        Add Sleep Record
+                    </a>
+                </div>
+
+                <div class="col-md-5 text-center">
+                    <i class="fas fa-moon moon-icon"></i>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!--App description-->
+    <section class="description">
+
+        <h2>Your Digital Sleep Journal</h2>
+
+        <div class="row">
+
+            <div class="col-md-4">
+                <div class="feature-card">
+                    <i class="fas fa-clock"></i>
+                    <h4>Record</h4>
+                    <p>Track your bedtime and wake-up time.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="feature-card">
+                    <i class="fas fa-book"></i>
+                    <h4>Notes</h4>
+                    <p>Write your sleep quality notes.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="feature-card">
+                    <i class="fas fa-edit"></i>
+                    <h4>Manage</h4>
+                    <p>View, update and delete your sleep records.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<%- include partials/footer.ejs %>

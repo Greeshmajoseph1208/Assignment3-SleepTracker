@@ -1,0 +1,48 @@
+<!--Navbar-->
+<nav class="navbar navbar-expand-lg">
+    <div class="container">
+
+        <a class="navbar-icon" href="/">
+            <i class="fa-solid fa-moon"></i> SleepTracker
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <% if (title=="Home") { %>
+                        <a class="nav-link active" href="/home">
+                            <i class="fa-solid fa-house"></i> Home
+                        </a>
+                    <% } else { %>
+                        <a class="nav-link" href="/home">
+                            <i class="fa-solid fa-house"></i> Home
+                        </a>
+                    <% } %>
+                </li>
+
+                <li class="nav-item">
+                    <% if (title=="Sleep Records") { %>
+                        <a class="nav-link active" href="/sleep">
+                            <i class="fa-solid fa-bed"></i> Sleep Records
+                        </a>
+                    <% } else { %>
+                        <a class="nav-link" href="/sleep">
+                            <i class="fa-solid fa-bed"></i> Sleep Records
+                        </a>
+                    <% } %>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>

@@ -1,0 +1,72 @@
+<%- include ../partials/header.ejs %>
+<%- include ../partials/main_nav.ejs %>
+
+<!--Content for the edit page-->
+<div class="container">
+    <div class="row">
+        <div class="offset-md-3 col-md-6">
+            <h1><%= title %></h1>
+
+            <form class="form sleep-form" method="post">
+
+                <div class="form-group">
+                    <input type="date" class="form-control"
+                        id="dateTextField"
+                        name="date"
+                        value="<%= Sleep.date.toISOString().slice(0,10) %>"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <input type="time" class="form-control"
+                        id="bedtimeTextField"
+                        name="bedtime"
+                        value="<%= Sleep.bedtime %>"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    
+                    <input type="time" class="form-control"
+                        id="wakeUpTimeTextField"
+                        name="wakeUpTime"
+                        value="<%= Sleep.wakeUpTime %>"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <select class="form-control"
+                        id="qualityTextField"
+                        name="quality" required>
+
+                        <option value="Poor" <%= Sleep.quality=="Poor"?"selected":"" %>>Poor</option>
+                        <option value="Fair" <%= Sleep.quality=="Fair"?"selected":"" %>>Fair</option>
+                        <option value="Good" <%= Sleep.quality=="Good"?"selected":"" %>>Good</option>
+                        <option value="Excellent" <%= Sleep.quality=="Excellent"?"selected":"" %>>Excellent</option>
+
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <textarea class="form-control"
+                        id="notesTextField"
+                        placeholder="Enter your notes"
+                        name="notes"><%= Sleep.notes %></textarea>
+                </div>
+
+                <br>
+
+                <button class="btn btn-primary" type="submit">
+                    <i class="fas fa-edit"></i> Submit
+                </button>
+
+                <a href="/sleep" class="btn btn-warning">
+                    Cancel
+                </a>
+
+            </form>
+        </div>
+    </div>
+</div>
+
+<%- include ../partials/footer.ejs %>

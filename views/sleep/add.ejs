@@ -1,0 +1,68 @@
+<%- include ../partials/header.ejs %>
+<%- include ../partials/main_nav.ejs %>
+
+<!--Content for the add page-->
+<div class="container">
+    <div class="row">
+        <div class="offset-md-3 col-md-6">
+            <h1><%= title %></h1>
+
+            <form class="sleep-form" method="post">
+
+                <div class="mb-3">
+                    <label for="date">Date</label>
+                    <input type="date" class="form-control"
+                        id="date"
+                        name="date" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="bedtime">Bedtime</label>
+                    <input type="time" class="form-control"
+                        id="bedtime"
+                        name="bedtime" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="wakeUpTime">Wake-up Time</label>
+                    <input type="time" class="form-control"
+                        id="wakeUpTime"
+                        name="wakeUpTime" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="quality">Sleep Quality</label>
+                    <select class="form-control"
+                        id="quality"
+                        name="quality" required>
+                        <option value="Poor">Poor</option>
+                        <option value="Fair">Fair</option>
+                        <option value="Good">Good</option>
+                        <option value="Excellent">Excellent</option>
+                    </select>
+                </div>
+
+                <div class="mb-4">
+                    <label for="notes">Notes</label>
+                    <textarea class="form-control"
+                        id="notes"
+                        placeholder="Enter notes"
+                        name="notes"></textarea>
+                </div>
+
+                <br>
+
+                <button class="btn btn-primary" type="submit">
+                    <i class="fas fa-edit"></i> Submit
+                </button>
+
+                <a href="/sleep" class="btn btn-warning">
+                    Cancel
+                </a>
+
+            </form>
+        </div>
+    </div>
+</div>
+
+<%- include ../partials/footer.ejs %>

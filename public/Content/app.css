@@ -1,0 +1,131 @@
+/* Nav bar */
+.navbar {
+    background-color: #1D1935;
+    padding: 18px 0;
+}
+
+.navbar-icon {
+    color: #C4B5FD;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: #DDD6FE;
+    margin-left: 15px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: white;
+}
+
+/*Footer*/
+.footer {
+    background-color: #1D1935;
+    color: #C4B5FD;
+    padding: 25px;
+    margin-top: auto;
+}
+
+.footer p {
+    color: #DDD6FE;
+}
+
+/*Body styling */
+body {
+    background-color: #F5F3FF;
+    color: #25213E;
+    
+}
+
+/* Homepage content */
+.content {
+    background-color: #25213E;
+    color: white;
+    padding: 70px 20px;
+}
+
+
+.content h3 {
+    color: #C4B5FD;
+}
+
+/* Moon styling */
+.moon-icon {
+    font-size: 160px;
+    color: #C4B5FD;
+    padding: 25px;
+}
+
+/* Homepage description */
+.description {
+    padding: 40px 20px;
+}
+
+.feature-card {
+    background-color: white;
+    
+}
+
+.feature-card i {
+    color: #6552A3;
+    
+}
+
+/* Sleep Records Page */
+.sleep-records {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.sleep-records h1 {
+    color: #25213E;
+    
+}
+
+.table {
+    background-color: white;
+    margin-top: 20px;
+}
+
+
+
+.table td {
+    padding: 12px;
+    vertical-align: middle;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: #6552A3;
+   
+}
+
+.btn-primary:hover {
+    background-color: #25213E;
+   
+}
+
+
+/* Forms */
+.sleep-form {
+    background-color: white;
+    padding: 30px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+
+.sleep-form label {
+    color: #25213E;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+
+
+.sleep-form .form-control {
+    border: 1px solid #C4B5FD;
+    padding: 10px;
+}
+
